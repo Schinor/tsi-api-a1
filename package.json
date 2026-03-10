@@ -4,25 +4,29 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-    
+    "dev": "ts-node src/tarefas.ts",
+    "build": "tsc",
+    "start": "node dist/tarefas.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Schinor/tsi-api-a1.git"
+    "url": "git+https://github.com/luisciaramicoli/aula-node-02-03-2026.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/Schinor/tsi-api-a1/issues"
+    "url": "https://github.com/luisciaramicoli/aula-node-02-03-2026/issues"
   },
-  "homepage": "https://github.com/Schinor/tsi-api-a1#readme",
+  "homepage": "https://github.com/luisciaramicoli/aula-node-02-03-2026#readme",
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^25.3.3",
-    "ts": "^0.2.2",
+    "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
   }
 }

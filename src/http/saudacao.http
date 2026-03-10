@@ -1,0 +1,35 @@
+@url = http://localhost:3000/tarefas
+
+GET http://localhost:3000/saudacao/Marcio
+
+###
+POST http://localhost:3000/saudacao
+Content-Type: application/json
+
+{
+    "nome": "Marcio"
+}
+
+###
+GET {{url}}/
+
+###
+GET {{url}}/2
+
+###
+POST {{url}}
+Content-Type: application/json
+
+{
+    "titulo": "Teste"
+}
+
+###
+
+PUT  {{url}}/2
+Content-Type: application/json
+
+{
+    "titulo": "Teste certo",
+    "concluida": true
+}
