@@ -2,11 +2,11 @@
   "name": "tsi-api-a1",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "dev": "ts-node src/tarefas.ts",
+    "dev": "ts-node src/server.ts",
     "build": "tsc",
-    "start": "node dist/tarefas.js"
+    "start": "node dist/server.js"
   },
   "repository": {
     "type": "git",

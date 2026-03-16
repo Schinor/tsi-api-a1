@@ -1,31 +1,15 @@
-import express, {Request, response, Response} from "express";
-import { request } from "node:http";
+import express, {Request, Response} from "express";
+import { Tarefa } from "./Models/tarefa";
+import tarefasRoutes from "./routes/tarefa";
+
 
 const app = express();
 const PORT = 3000;
 
 app.use(express.json());
 
-app.get("/", (req: Request, res: Response) => {
-    res.send("Servidor executando com sucesso");
-});
-
-app.get("/saudacao/:nome", (req: Request, res: Response) => {
-    const nome = req.params.nome;
-    // res.send("Olá" + name);
-    res.json({
-        mensagem: `Olá ${nome}!`
-    });
-});
+app.use("/tarefas", tarefasRoutes);
 
 app.listen(PORT, () => {
-    console.log("Servidor executando em localhost");
+    console.log(`Servidor executando em localhost: ${PORT}`);
 });
-
-app.post("/saudacao", (req: Request, res: Response) => {
-    const {nome} = req.body;
-
-    res.json({
-        mensagem: `Olá ${nome}!`
-    })
-})

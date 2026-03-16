@@ -1,15 +1,5 @@
 @url = http://localhost:3000/tarefas
 
-GET http://localhost:3000/saudacao/Marcio
-
-###
-POST http://localhost:3000/saudacao
-Content-Type: application/json
-
-{
-    "nome": "Marcio"
-}
-
 ###
 GET {{url}}/
 
